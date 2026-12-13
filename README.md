@@ -38,6 +38,18 @@ http://localhost:8000
 
 直接双击 `index.html` 也可以打开，但使用本地服务器更容易检查图片和视频路径。
 
+## 更新 GitHub Pages
+
+网站已经发布到 GitHub Pages。以后修改内容后，按以下步骤更新：
+
+```bash
+git add .
+git commit -m "Update personal website"
+git push
+```
+
+不需要每次都从 GitHub 下载 ZIP。完整的更新、预览和排错步骤见 `GITHUB_UPDATE.md`。
+
 ## 最常修改的内容
 
 ### 修改首页文字
