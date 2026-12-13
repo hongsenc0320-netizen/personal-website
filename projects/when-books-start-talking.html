@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="When Books Start Talking explores a VR library where socially interactive AI book agents support conversation and active learning."
+    >
+    <meta name="theme-color" content="#f6f0e7">
+    <title>When Books Start Talking - Hongsen Chen</title>
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <script src="../assets/js/main.js" defer></script>
+  </head>
+  <body class="project-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-name" href="../index.html">
+          Hongsen Chen <span aria-hidden="true">/</span> Personal Website
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="../index.html#intro">About</a>
+          <a href="../index.html#featured">Featured</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#publications">Publications</a>
+          <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#talks">Talks</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <header class="project-hero">
+        <div class="container">
+          <a class="back-link" href="../index.html#projects">
+            <span aria-hidden="true">←</span> All projects
+          </a>
+          <p class="eyebrow">Project 01 · Research and interaction design</p>
+          <h1>When Books Start Talking</h1>
+          <p class="project-deck">
+            A virtual library where socially interactive AI book agents support
+            conversation, reflection, and shared inquiry.
+          </p>
+
+          <dl class="project-meta">
+            <div>
+              <dt>Role</dt>
+              <dd>Designer and first author</dd>
+            </div>
+            <div>
+              <dt>Format</dt>
+              <dd>VR library concept</dd>
+            </div>
+            <div>
+              <dt>Collaboration</dt>
+              <dd>Yuhe Qin and Hongsen Chen</dd>
+            </div>
+            <div>
+              <dt>Dissemination</dt>
+              <dd>Paper and invited talks, 2026</dd>
+            </div>
+          </dl>
+
+          <img
+            class="project-cover"
+            src="../assets/images/book-agents-project-cover.jpg"
+            alt="Diagram of four socially interactive ways to explore the virtual library"
+            width="1448"
+            height="1086"
+          >
+
+          <div class="project-video">
+            <video
+              controls
+              playsinline
+              preload="metadata"
+            >
+              <source
+                src="../assets/videos/when-books-start-talking-demo.mp4"
+                type="video/mp4"
+              >
+              Your browser does not support the video element.
+            </video>
+            <p class="media-caption">
+              Project walkthrough: exploring the virtual library and its
+              socially interactive book agents.
+            </p>
+          </div>
+        </div>
+      </header>
+
+      <section class="project-content-section" aria-labelledby="overview-title">
+        <div class="container project-layout">
+          <article class="project-body">
+            <h2 id="overview-title">Overview</h2>
+            <p>
+              When Books Start Talking explores how a virtual library could
+              become a socially interactive learning environment in which books
+              become conversational agents powered by large language models.
+              Instead of experiencing books as static resources, visitors can
+              meet them as characters that move through the library, speak with
+              one another, and reveal interdisciplinary connections.
+            </p>
+
+            <h3>The challenge</h3>
+            <p>
+              Traditional classification systems make interdisciplinary
+              connections difficult to see. A topic such as creativity may be
+              distributed across art, education, and cognitive science, leaving
+              visitors to understand the classification system, navigate
+              distant shelves, and synthesize the relationships themselves. The
+              project asks how conversational agents could lower that barrier
+              and support more open-ended exploration.
+            </p>
+
+            <h3>My role</h3>
+            <p>
+              I co-developed the virtual library project with Yuhe Qin and am
+              the first author of the accompanying conference paper.
+            </p>
+
+            <h3>Interaction design</h3>
+            <ul>
+              <li>
+                The Library Guide welcomes visitors, explains the organization
+                of the space, and recommends related books from other
+                disciplines.
+              </li>
+              <li>
+                Visitors can pair two books and listen as their agents identify
+                a shared topic and discuss it from different disciplinary
+                perspectives.
+              </li>
+              <li>
+                Book agents also initiate spontaneous conversations when they
+                encounter one another, allowing visitors to overhear
+                interdisciplinary connections they did not plan to explore.
+              </li>
+              <li>
+                Visitors can interrupt an ongoing conversation, choose one book
+                agent, and ask their own questions.
+              </li>
+            </ul>
+
+            <h3>Technical implementation</h3>
+            <p>
+              The experience was developed in Unity 2022.3 using the XR
+              Interaction Toolkit. Each book agent uses a VRM character model
+              loaded through UniVRM and an independent knowledge base covering
+              its book title, summary, and themes. Convai supports the
+              large-language-model conversations, while a custom NPC2NPC
+              ConversationManager coordinates autonomous dialogue between
+              agents.
+            </p>
+
+            <div class="media-section">
+              <img
+                src="../assets/images/book-agents-setup.jpg"
+                alt="Diagrams explaining the on-site VR work experience and setup"
+                width="1800"
+                height="549"
+                loading="lazy"
+              >
+              <p class="media-caption">
+                The on-site experience uses a 1.5 m x 1.5 m area and lasts four
+                to five minutes, including setup and exploration.
+              </p>
+            </div>
+
+            <div class="media-grid">
+              <img
+                src="../assets/images/book-agents-cover.jpg"
+                alt="Character and visual design of the book agents"
+                width="1800"
+                height="496"
+                loading="lazy"
+              >
+              <img
+                src="../assets/images/book-agents-headset.jpg"
+                alt="VR headset and hand controllers used for the experience"
+                width="1800"
+                height="1201"
+                loading="lazy"
+              >
+              <img
+                src="../assets/images/book-agents-exhibition.jpg"
+                alt="Exhibition venue and VR setup for When Books Start Talking"
+                width="1800"
+                height="1350"
+                loading="lazy"
+              >
+              <img
+                src="../assets/images/book-agents-visitor.jpg"
+                alt="Visitor using the VR experience while an external display mirrors the view"
+                width="1800"
+                height="1201"
+                loading="lazy"
+              >
+            </div>
+
+            <h3>Dissemination</h3>
+            <p>
+              The project is presented in the ICHEC 2026 paper "When Books Start
+              Talking: Reimagining Libraries through Socially Interactive Book
+              Agents." It was also presented at the AI Literacy Bootcamp for
+              Librarians and Advanced Digital Library Seminar in Ningbo and the
+              Joint Symposium of ABAMAPLP, ABAMACHINA and GHMULA in Macau, both
+              in 2026.
+            </p>
+          </article>
+
+          <aside class="project-sidebar" aria-label="Project summary">
+            <h2>Project focus</h2>
+            <p>
+              Exploring how conversational agents can turn immersive library
+              spaces into sites for social and active learning.
+            </p>
+            <ul class="tag-list" aria-label="Project topics">
+              <li class="tag">VR</li>
+              <li class="tag">AI agents</li>
+              <li class="tag">Interaction design</li>
+              <li class="tag">Library innovation</li>
+              <li class="tag">Research</li>
+            </ul>
+            <p class="small">
+              Project team: Hongsen Chen and Yuhe Qin. Paper first author:
+              Hongsen Chen.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <div class="container">
+        <a class="next-project" href="panmen-through-time.html">
+          <div>
+            <p>Back to the first project</p>
+            <h2>Panmen Through Time</h2>
+          </div>
+          <span class="text-link">View project <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          © <span id="current-year">2026</span> Hongsen Chen. All rights
+          reserved.
+        </p>
+        <div class="footer-links">
+          <a href="../index.html#projects">Projects</a>
+          <span>samchen320@126.com</span>
+          <a href="#main-content">Back to top</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
