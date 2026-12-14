@@ -58,23 +58,21 @@ git push
 打开 `index.html`，在浏览器中搜索以下关键词，就能快速定位到对应区域：
 
 - `HERO`：姓名、职位、首屏介绍
-- `01 / ABOUT ME`：英文姓名、自我介绍和当前申请硕士项目的说明
-- `02 / FEATURED PROJECT`：When Books Start Talking 和项目视频
-- `03 / WORK EXPERIENCE`：工作经历、教育背景和技能
-- `04 / PUBLICATIONS`：论文
-- `05 / PROJECTS`：三个项目卡片
-- `06 / TALKS`：两个受邀讲座，按上下两行排列
+- `01 / ABOUT ME`：自我介绍、News，以及教育背景、研究方向和技能卡片
+- `02 / WORK EXPERIENCE`：两条工作经历
+- `03 / PUBLICATIONS`：论文卡片
+- `04 / PROJECTS`：三个项目卡片，不在首页提供跳转
+- `05 / TALKS`：两个受邀讲座，按上下两行排列
 - `CONTACT`：公开邮箱
 
 首页顺序现在是：
 
 ```text
 01 About me
-02 Featured project
-03 Work experience
-04 Publications
-05 Projects
-06 Talks
+02 Work experience
+03 Publications
+04 Projects
+05 Talks
 Contact
 ```
 
@@ -91,11 +89,12 @@ Contact
 项目编号顺序现在是：
 
 ```text
-01 When Books Start Talking
-02 Panmen Through Time
-03 MIL Guardian
-04 OurPlace
+Project 01: Panmen Through Time
+Project 02: MIL Guardian
+Project 03: OurPlace
 ```
+
+When Books Start Talking 不再列入 Projects，调整为 Publications 中的第一条。
 
 ### 更换图片
 
