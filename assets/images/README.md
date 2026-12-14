@@ -9,6 +9,7 @@
 - `panmen-cover.jpg`：Panmen Through Time 项目封面。
 - `panmen-overview.jpg`：Panmen 的 AR、VR 和用户画像说明。
 - `panmen-timeline.jpg`：Panmen 建筑演变时间线。
+- `panmen-timeline-web.jpg`：Panmen 时间线网页压缩版。
 - `panmen-ar-interface.jpg`：Panmen AR 手机界面。
 - `panmen-persona-goals.jpg`：用户画像中的目标与背景。
 - `panmen-persona-challenges.jpg`：用户画像中的挑战。
@@ -19,13 +20,29 @@
 - `mil-guardian-nfc.jpg`：NFC 验证层。
 - `mil-guardian-mechanics.jpg`：游戏设计原则。
 - `mil-unesco-certificate.jpg`：UNESCO Youth Hackathon 参与证书。
+- `ourplace-cover.jpg`：OurPlace 项目卡片和详情页头图。
+- `ourplace-ar.jpg`：OurPlace 实体地图上的 AR 内容。
+- `ourplace-app-landscape.png`：逆时针旋转后的 OurPlace 横版手机界面。
 - `book-agents-cover.jpg`：书灵角色设计。
+- `book-agents-project-cover-detail.jpg`：When Books 详情页横版头图。
+- `book-agents-setup-web.jpg`：When Books 现场体验说明图。
 - `book-agents-experience.jpg`：虚拟图书馆交互总览。
 - `book-agents-setup.jpg`：现场体验与场地设计。
 - `book-agents-headset.jpg`：VR 头显和手柄。
 - `book-agents-exhibition.jpg`：现场展览环境。
 - `book-agents-visitor.jpg`：访客体验和外接屏幕。
 - `talk-ningbo.jpg`：宁波 AI Literacy Bootcamp 的当前展示图片。
+- `logo-hkust-gz.png`：港科广工作经历标识，透明底。
+- `logo-foshan-library.png`：佛山禅城区图书馆工作经历标识，透明底。
+
+## Publications 小图
+
+首页 Publications 使用 16:9 小图。目前已经加入两张：
+
+- `publication-when-books.jpg`：When Books Start Talking 论文配图。
+- `publication-vr-forest.jpg`：Virtual Reality Forest 论文配图。
+
+IJHCI 条目没有配图，因此不显示图片占位框。
 
 ## 更换图片
 

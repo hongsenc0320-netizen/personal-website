@@ -1,2 +1,10 @@
 .DS_Store
 Thumbs.db
+
+# Local high-resolution source images; optimized web versions are committed.
+assets/images/book-agents-project-cover2.png
+assets/images/book-agents-project-cover3.png
+assets/images/book-agents-setup2.png
+assets/images/ourplace-app.png
+assets/images/ourplace-cocreation.jpg
+assets/images/panmen-timeline2.png
