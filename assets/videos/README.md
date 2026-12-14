@@ -6,6 +6,14 @@
 
 - `when-books-start-talking-demo.mp4`
 
+MIL Guardian 项目页也已经加入：
+
+- `mil-guardian-demo.mp4`
+
+OurPlace 项目页也已经加入：
+
+- `ourplace-demo.mp4`
+
 以后还可以继续加入其他项目视频，例如：
 
 - `panmen-demo.mp4`

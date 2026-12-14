@@ -10,9 +10,21 @@
 - `panmen-overview.jpg`：Panmen 的 AR、VR 和用户画像说明。
 - `panmen-timeline.jpg`：Panmen 建筑演变时间线。
 - `panmen-timeline-web.jpg`：Panmen 时间线网页压缩版。
+- `panmen-timeline-docx.jpg`：最新 Word 文件中的 Panmen 时间线。
+- `panmen-historical-view.jpg`：1936 年 Panmen Gate 历史图像。
+- `panmen-masonry.jpg`：墙体交界处砌体细节。
+- `panmen-wall-materials.jpg`：不同墙体材料细节。
+- `panmen-maya-avatar.png`：Maya 用户画像头像。
+- `panmen-persona-identity.jpg`：Maya 的身份与场景。
+- `panmen-persona-goals.jpg`：Maya 的目标。
+- `panmen-persona-challenges-four.jpg`：Maya 的挑战。
+- `panmen-persona-thought.jpg`：Maya 的代表性想法。
+- `panmen-ar-step-1.jpg` 至 `panmen-ar-step-6.jpg`：六步 AR 故事板。
+- `panmen-scanning.jpg`：手持激光扫描过程。
+- `panmen-point-cloud.jpg`：点云建模结果。
+- `panmen-vr-character.jpg`：VR 角色交互。
+- `panmen-vr-interface.jpg`：VR 门楼模型与相机界面。
 - `panmen-ar-interface.jpg`：Panmen AR 手机界面。
-- `panmen-persona-goals.jpg`：用户画像中的目标与背景。
-- `panmen-persona-challenges.jpg`：用户画像中的挑战。
 - `panmen-certificate-cipa.jpg`：CIPA XR Heritage Summer School 证书。
 - `panmen-certificate-xjtlu.jpg`：XJTLU XR Heritage Summer School 证书。
 - `mil-guardian-cover.jpg`：MIL-Al QUEST 游戏封面。
@@ -20,9 +32,11 @@
 - `mil-guardian-nfc.jpg`：NFC 验证层。
 - `mil-guardian-mechanics.jpg`：游戏设计原则。
 - `mil-unesco-certificate.jpg`：UNESCO Youth Hackathon 参与证书。
-- `ourplace-cover.jpg`：OurPlace 项目卡片和详情页头图。
-- `ourplace-ar.jpg`：OurPlace 实体地图上的 AR 内容。
-- `ourplace-app-landscape.png`：逆时针旋转后的 OurPlace 横版手机界面。
+- `ourplace-cover.jpg`：OurPlace 首页项目卡片图片。
+
+- `ourplace-map-interaction.jpg`：扫描实体地图与 AR 内容。
+- `ourplace-digital-residents-landscape.jpg`：逆时针旋转后的 AI Digital Residents 横版图片。
+- `ourplace-co-creation.jpg`：社区内容上传与共创界面。
 - `book-agents-cover.jpg`：书灵角色设计。
 - `book-agents-project-cover-detail.jpg`：When Books 详情页横版头图。
 - `book-agents-setup-web.jpg`：When Books 现场体验说明图。
