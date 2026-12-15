@@ -49,16 +49,63 @@
               technology, and people through thoughtful, accessible design.
             </p> -->
 
-            <aside class="hero-news" aria-label="Latest news">
-              <span class="hero-news-label">News</span>
-              <p>
-                <time datetime="2026-11">2026-11</time>
-                At the Joint Symposium of ABAMAPLP, ABAMACHINA & GHMULA, held at the University of Macau, I joined Foster Zhang in a joint presentation on "From Information Storage to Cognitive Accelerator: Building an AI-Driven Active Learning Commons," where I shared my project.
-              </p>
-              <p>
-                <time datetime="2026-10">2026-10</time>
-                At the AI Literacy Bootcamp for Librarians and Advanced Digital Library Seminar (AI4L Bootcamp × ADLS), held at Ningbo Library, China, I joined Foster Zhang in a joint presentation on "Information Literacy Cultivation in the AI Context," where I shared my project, and also delivered an individual talk on "VR Library AI Agent Prototype and Scenario Design."
-              </p>
+            <aside
+              class="hero-news"
+              aria-label="Latest news"
+              data-news-carousel
+            >
+              <div class="hero-news-header">
+                <span class="hero-news-label">News</span>
+                <div class="news-dots" aria-label="Choose a news item">
+                  <button
+                    class="news-dot is-active"
+                    type="button"
+                    aria-label="Show news from November 2026"
+                    aria-current="true"
+                    data-news-dot
+                  ></button>
+                  <button
+                    class="news-dot"
+                    type="button"
+                    aria-label="Show news from October 2026"
+                    data-news-dot
+                  ></button>
+                </div>
+              </div>
+
+              <div class="news-slides">
+                <article
+                  class="news-slide is-active"
+                  aria-hidden="false"
+                  data-news-slide
+                >
+                  <p>
+                    <time datetime="2026-11">2026-11</time>
+                    At the Joint Symposium of ABAMAPLP, ABAMACHINA &amp; GHMULA,
+                    held at the University of Macau, I joined Foster Zhang in a
+                    joint presentation on "From Information Storage to
+                    Cognitive Accelerator: Building an AI-Driven Active
+                    Learning Commons," where I shared my project.
+                  </p>
+                </article>
+
+                <article
+                  class="news-slide"
+                  aria-hidden="true"
+                  data-news-slide
+                >
+                  <p>
+                    <time datetime="2026-10">2026-10</time>
+                    At the AI Literacy Bootcamp for Librarians and Advanced
+                    Digital Library Seminar (AI4L Bootcamp × ADLS), held at
+                    Ningbo Library, China, I joined Foster Zhang in a joint
+                    presentation on "Information Literacy Cultivation in the
+                    AI Context," where I shared my project, and also delivered
+                    an individual talk on "VR Library AI Agent Prototype and
+                    Scenario Design."
+                  </p>
+                </article>
+              </div>
             </aside>
 
             <div class="button-row">

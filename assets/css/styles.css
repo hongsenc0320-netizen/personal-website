@@ -417,14 +417,73 @@ main {
   background: var(--green-pale);
 }
 
+.hero-news-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 7px;
+}
+
 .hero-news-label {
-  display: block;
-  margin-bottom: 5px;
   color: var(--green-dark);
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
+}
+
+.news-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.news-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 1px solid var(--green-dark);
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+  transition:
+    width 160ms ease,
+    background-color 160ms ease;
+}
+
+.news-dot:hover {
+  background: rgba(80, 100, 77, 0.35);
+}
+
+.news-dot.is-active {
+  width: 20px;
+  background: var(--green-dark);
+}
+
+.news-dot:focus-visible {
+  outline-offset: 3px;
+}
+
+.news-slides {
+  display: grid;
+}
+
+.news-slide {
+  grid-area: 1 / 1;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(4px);
+  transition:
+    opacity 220ms ease,
+    transform 220ms ease,
+    visibility 220ms ease;
+}
+
+.news-slide.is-active {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .hero-news p {
@@ -440,6 +499,13 @@ main {
   font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   font-size: 0.8rem;
   font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .news-slide,
+  .news-dot {
+    transition: none;
+  }
 }
 
 .hero-aside {
